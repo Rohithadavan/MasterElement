@@ -1,12 +1,8 @@
 package utilities;
-
 import java.io.FileInputStream;
 import java.util.Properties;
-
 public class ConfigReader {
-
     static Properties prop;
-
     static {
         try {
             FileInputStream fis = new FileInputStream("src/test/resources/config.properties");
@@ -16,7 +12,6 @@ public class ConfigReader {
             e.printStackTrace();
         }
     }
-
     public static String getProperty(String key) {
         return prop.getProperty(key);
     }
